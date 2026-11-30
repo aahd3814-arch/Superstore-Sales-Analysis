@@ -28,7 +28,8 @@ An end-to-end data analysis project exploring retail sales performance across 9,
 ## 🖼️ Dashboard Preview
 
 ### 1. Sales Overview
-![Sales Overview](overview.png)
+![Sales Overview](Screenshot%2026-11-26%20113357.png
+)
 
 ### 2. Regional & Customer Segments Analysis
 ![Regional and Segments](Regional&segments.png)
